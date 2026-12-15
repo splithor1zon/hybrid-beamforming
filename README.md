@@ -20,7 +20,7 @@ This paper studies a two-stage **hybrid digital and analog beamforming** archite
 
 *Figure 1: Block diagram of a MIMO system with hybrid digital and analog beamforming.*
 
-The transmitter splits precoding into a digital baseband stage ($\mathbf{V}_{\text{D}}$) across $N_t^{\text{RF}}$ RF chains and an analog phase-shifter network ($\mathbf{V}_{\text{RF}}$, constant-modulus entries). At the receiver (for multi-antenna users), signals pass through an analog combiner ($\mathbf{W}_{\text{RF}}$), $N_r^{\text{RF}}$ RF chains, and a digital combiner ($\mathbf{W}_{\text{D}}$).
+The transmitter splits precoding into a digital baseband stage ($\mathbf{V_{\mathrm{D}}}$) across $N_t^{\text{RF}}$ RF chains and an analog phase-shifter network ($\mathbf{V_{\mathrm{RF}}}$, constant-modulus entries). At the receiver (for multi-antenna users), signals pass through an analog combiner ($\mathbf{W_{\mathrm{RF}}}$), $N_r^{\text{RF}}$ RF chains, and a digital combiner ($\mathbf{W_{\mathrm{D}}}$).
 
 The library covers both scenarios analyzed in the paper:
 1. **Single-User Point-to-Point MIMO** ($\min(N, M) \gg N_s$): Jointly maximizing spectral efficiency under a total transmit power budget using Algorithm 1, Algorithm 2 (with KKT water-filling), $N_s < N^{\text{RF}} < 2 N_s$ extensions, finite-resolution phase shifters, and exact $N^{\text{RF}} \ge 2 N_s$ realization.
